@@ -100,6 +100,7 @@ def main():
     model.build_base_model()
     model.hyperparameter_tuning(X_train_fe, y_train)
     model.train_model(X_train_fe, y_train)
+    model.get_feature_importance(X_train_fe.columns.tolist())
     
     # 输出当前使用的模型
     print(f"\n当前使用的模型: RandomForestClassifier (MultiOutputClassifier)")
